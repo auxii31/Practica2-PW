@@ -1,0 +1,1151 @@
+/*Fonts Styles para cada título o parrafos*/
+/*header*/
+@font-face {
+    font-family: BabyGemoy;
+    src: url(fonts/Baby\ Gemoy.ttf);
+}
+/*h2*/
+@font-face {
+    font-family: Kathen;
+    src: url(fonts/Kathen\ Font\ by\ Situjuh\ \(7NTypes\).otf);
+}
+/*h3*/
+@font-face {
+    font-family: SuperHoney;
+    src: url(fonts/Super\ Honey.ttf);
+}
+/*h1*/
+@font-face {
+    font-family: ChewyBubble;
+    src: url(fonts/Chewy\ Bubble.otf);
+}
+/*form*/
+@font-face {
+    font-family: Pumpkin;
+    src: url(fonts/SonoVariable.ttf);
+}
+/*h4*/
+@font-face {
+    font-family: Chicken;
+    src: url(fonts/CHICKEN\ Pie\ Height.otf);
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                            Especificaciones generales para todo el documento
+-------------------------------------------------------------------------------------------------------------------------------------*/
+h1{
+    font-family: 'ChewyBubble';
+    font-size: 50px;
+    font-weight: lighter;
+    color: #be1a87;
+}
+h2{
+    font-family: 'Kathen';
+    font-size: 30px;
+    font-weight: lighter;
+    color: #8d1366;
+}
+h3{
+    font-family: 'SuperHoney';
+    font-size: 25px;
+    font-weight: lighter;
+    color: #faa4f4;
+}
+h4{
+    font-family: 'Chicken';
+    font-size: 20px;
+    font-weight: lighter;
+    color: #be1a87;
+}
+p, ul, li, details{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+form label{
+    font-family: 'Pumpkin';
+    font-size: 15px;
+    color:#138d77;
+    background-color: #ccfaa4;
+}
+form input{
+    border-color: #138d77;
+}
+body{
+    /*Como quiero añadir opacidad al fondo y no se hacerlo con hexadecimal, lo voy a hacer con rgb*/
+    background-color: rgba(250, 164, 247, 0.3);
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                        Especificaciones header
+-------------------------------------------------------------------------------------------------------------------------------------*/
+ /*justify-content: space-between; Centra horizontalmente el contenido y separa los tres elementos a los extremos y centro, pagina 19 del documento*/
+#principal, #navegador{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px auto;
+}
+/*quiero un titulo especial, distinto a los h1 normales*/
+#titulo{
+    font-family: 'BabyGemoy';
+    font-size: 50px;
+    color: #8d1366;
+}
+/*Para conseguir que en el formulario de incio de seión esten uno encima de otro uso el display block para que ocupen cada label y cada input una único linea*/
+#formulario label, #formulario input, #formulario a{
+    display: block;
+    margin-bottom: 10px;
+}
+#formulario label{
+    padding: 5px;
+}
+#formulario input{
+    width: 99%;
+}
+#formulario a:hover{
+    background-color: #76ab15;
+}
+.boton{
+    background-color: #87be1a;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: 'Pumpkin';
+    padding: 7px;
+    border: 2px #138d77;
+    border-style: groove;
+    border-radius: 10px;
+    text-align: center;
+}
+#navegador a{
+    color: #8d1366;
+    font-family: 'Chicken';
+    font-size: 20px;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px #FFFFFF;
+    background-color: #faa4f4;
+    padding: 5px;
+    border-radius: 5px;
+}
+#navegador a:hover{
+    background-color: white;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones index
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#main-index{
+    background-image: url("imagenes/gimnasio-principal.png");
+    padding: 5px 10px;
+}
+#Introduccion h1, #Introduccion h2, #Introduccion p{
+    background-color: rgba(250, 164, 247, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    height: 100px;
+    width: 50%;
+    margin: 20px auto;
+}
+#Introduccion h1, #Introduccion h2{
+    padding: 1px;
+}
+#Introduccion p{
+    padding: 30px;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                        Especificaciones footer
+-------------------------------------------------------------------------------------------------------------------------------------*/
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px auto;
+    text-align: center;
+}
+footer a{
+    color: #8d1366;
+    font-family: 'Chicken';
+    font-size: 15px;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px #FFFFFF;
+    background-color: #faa4f4;
+    padding: 5px;
+    border-radius: 5px;
+    width: 20%;
+    margin: 20px auto;
+}
+footer a:hover{
+    background-color: white;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones contacto
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#main-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px auto;
+}
+#datos_desarrolladora, #contacto{
+    background-color: rgba(250, 164, 247, 0.4);
+    justify-content: center;
+    width: 50%;
+    margin: 10px 10px;
+    padding: 10px 30px;
+}
+#datos_desarrolladora{
+    text-align: justify;
+}
+#contacto{
+    text-align: center;
+}
+.direccion{
+    display: inline;
+}
+/* Quería que todo estuviera centrado, uno encima de otro, pero los label y los input de los radiobuttons en una misma línea*/
+#form-contacto label, #form-contacto input[type="text"], #form-contacto input[type="email"], #form-contacto textarea {
+    display: block;
+    width: 30%;
+    margin: 10px auto;
+    padding: 5px;
+    text-align: center;
+}
+
+#form-contacto .radio-linea {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 10px auto;
+    width: 100%;
+}
+
+/*Para darle el mismo aspecto que a los falsos botones*/
+#form-contacto input[type="submit"] {
+    background-color: #87be1a;
+    color: black;
+    font-size: 20px;
+    font-family: 'Pumpkin';
+    padding: 7px;
+    border: 2px #138d77;
+    border-style: groove;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px auto;
+    display: block;
+}
+
+#form-contacto input[type="submit"]:hover {
+    background-color: #76ab15;
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones alta e inicio sesion
+-------------------------------------------------------------------------------------------------------------------------------------*/
+.h1-defecto{
+    text-align: center;
+}
+ /*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones alta usuarios = registro
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#alta_usuario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(250, 164, 247, 0.4);
+    padding: 40px;
+    margin: 0 auto;
+    width: fit-content;
+    flex-direction: column;
+    border-radius: 10px;
+}
+#form-registro input[type="date"], #form-registro input[type="tel"], #form-registro input[type="password"], #form-registro input[type="text"], 
+#form-registro input[type="email"], #form-registro label, #form-registro select{
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+    padding: 5px;
+    text-align: center;
+}
+#form-registro input[type="reset"]{
+    background-color: #87be1a;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: 'Pumpkin';
+    padding: 7px;
+    border: 2px #138d77;
+    border-style: groove;
+    border-radius: 10px;
+    text-align: center;
+}
+#form-registro input[type="reset"]:hover {
+    background-color: #76ab15;
+}
+
+/*Esto lo he hecho para poder poner el label al lado de la checkbox*/
+#form-registro #checkbox-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px auto;
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+}
+#form-registro #checkbox-line input[type="checkbox"], #form-registro #checkbox-line label {
+    display: inline;
+}
+#alta_usuario .boton{
+    margin-top: 15px;
+}
+#alta_usuario a:hover{
+    background-color: #76ab15;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones conoce club
+-------------------------------------------------------------------------------------------------------------------------------------*/
+
+#main-conoce {
+    max-width: 1200px;
+    margin: auto;
+}
+#main-conoce h1{
+    text-align: center;
+}
+.especial {
+    text-align: center;
+}
+#main-conoce article {
+    background-color: #ffffff;
+    padding: 32px;
+    margin-bottom: 32px;
+    border-radius: 16px;    
+    transition: 0.3s;
+}
+#main-conoce article:hover {
+    transform: translateY(-5px);
+}
+#main-conoce ul {
+    padding-left: 10px;
+    list-style: square;
+}
+#main-conoce ul li {
+    margin-bottom: 7px;
+}
+#main-conoce img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+#main-conoce img:hover {
+    transform: scale(1.05);
+}
+#main-conoce a {
+    color: #87be1a;
+    text-decoration: none;
+}
+#plano {
+    text-align: center;
+}
+#plano img {
+    max-width: 90%;
+    border: 2px solid #e5e7eb;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones eventos
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#main-eventos {
+    max-width: 1200px;
+    margin: auto;
+}
+#main-eventos h1 {
+    text-align: center;
+}
+.evento {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 32px;
+    margin-bottom: 48px;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+}
+.evento img {
+    border-radius: 12px;
+    width: 100%;
+    max-width: 300px;
+}
+/*Estilo de etiquetas "Organiza", "Deporte", etc.*/
+.rotulo {
+    font-weight: bold;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones sugerencias
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#main-sugerencias {
+    max-width: 1000px;
+    margin: auto;
+}
+#EOS{
+    display: grid;
+    gap: 48px;
+    margin-bottom: 64px;
+}
+#main-sugerencias article {
+    background-color: #ffffff;
+    border-left: 5px solid #880e4f;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+#main-sugerencias article h1 {
+    border-bottom: 2px solid #faa4f4;
+}
+#main-sugerencias article p {
+    text-align: justify;
+}  
+#Formulario {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+} 
+#Formulario h1 {
+    text-align: center;
+    border-bottom: 2px solid #138d77;
+}  
+#main-sugerencias form {
+    display: grid;
+    gap: 16px;
+}  
+#main-sugerencias label {
+    margin-top: 16px;
+}  
+#main-sugerencias input[type="text"], #main-sugerencias input[type="password"], #main-sugerencias input[type="number"], #main-sugerencias select,
+#main-sugerencias textarea {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+} 
+#main-sugerencias input[type="submit"], #main-sugerencias input[type="reset"]{
+    background-color: #87be1a;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: 'Pumpkin';
+    padding: 7px;
+    border: 2px #138d77;
+    border-style: groove;
+    border-radius: 10px;
+    text-align: center;
+}
+#main-sugerencias input[type="submit"]:hover, #main-sugerencias input[type="reset"]:hover {
+    background-color: #76ab15;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones informacion
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#main-info {
+    max-width: 1200px;
+    margin: 32px auto;
+    padding: 32px;
+}
+#main-info h1 {
+    text-align: center;
+}  
+#main-info h2 {
+    margin-top: 32px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #138d77;
+    padding-bottom: 16px;
+}  
+#main-info table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 32px 0;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}  
+#main-info caption {
+    caption-side: top;
+    font-weight: bold;
+    padding: 8px;
+}  
+#main-info th, #main-info td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}  
+#main-info thead {
+    background-color: rgba(250, 164, 247, 0.5);
+    font-weight: bold;
+}  
+#main-info thead #color-dist{
+    background-color: rgba(141, 19, 102, 0.4); 
+}
+#main-info .apertura-completa {
+    background-color: #c8e6c9;
+}  
+#main-info .apertura-manana {
+    background-color: #fff9c4;
+}  
+#main-info .cierre {
+    background-color: #ffcdd2; 
+}
+#leyenda-calendario {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+#leyenda-calendario caption {
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 10px;
+}  
+#leyenda-calendario td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}  
+#leyenda-calendario td.apertura-completa {
+    background-color: #c8e6c9;
+    width: 20px;
+    height: 20px;
+}  
+#leyenda-calendario td.apertura-manana {
+    background-color: #fff9c4;
+    width: 20px;
+    height: 20px;
+}  
+#leyenda-calendario td.cierre {
+    background-color: #ffcdd2;
+    width: 20px;
+    height: 20px;
+}  
+#main-info address {
+    font-style: normal;
+    background-color: #eee;
+    padding: 16px;
+    border-left: 4px solid #138d77;
+    margin-bottom: 16px;
+}  
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones actividades
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#main-actividades {
+    display: flex;
+    flex-wrap: wrap;
+}
+#main-actividades h1, #main-actividades h2, #main-actividades h4, #DescripcionActividad {
+    width: 100%;
+    text-align: center;
+}
+#main-actividades aside {
+    width: 250px;
+    background-color: #ccfaa4;
+    padding: 20px;
+}
+#main-actividades a{
+    text-decoration: none;
+}
+#menu ul {
+    list-style: none;
+}
+#menu a{
+    display: block;
+    padding: 8px 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #138d77;
+}
+#menu a:hover{
+    background-color: #87be1a;
+    color: black;
+}
+#actividades {
+    flex: 1;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.actividad {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+.actividad img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.actividad:hover {
+    transform: scale(1.05);
+}
+.paginacions{
+    background-color: #87be1a;
+    color: black;
+    font-size: 15px;
+    text-decoration: none;
+    font-family: 'Pumpkin';
+    padding: 4px 12px;
+    height: 30px;
+    line-height: 22px;
+    border: 2px #138d77;
+    border-style: groove;
+    border-radius: 6px;
+    text-align: center;
+    display: inline-block;
+    max-width: 150px;
+    margin: 10px auto;
+    grid-column: 3;
+}
+.paginaciona{
+    background-color: #87be1a;
+    color: black;
+    font-size: 15px;
+    text-decoration: none;
+    font-family: 'Pumpkin';
+    padding: 4px 12px;
+    height: 30px;
+    line-height: 22px;
+    border: 2px #138d77;
+    border-style: groove;
+    border-radius: 6px;
+    text-align: center;
+    display: inline-block;
+    max-width: 150px;
+    margin: 10px auto;
+    grid-column: 1;
+}
+.paginacions:hover, .paginaciona:hover{
+    background-color: #76ab15;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Especificaciones actividad
+-------------------------------------------------------------------------------------------------------------------------------------*/
+#detalle-actividad {
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 900px;
+}
+
+#detalle-actividad h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#detalle-actividad img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 8px;
+}
+
+#detalle-actividad p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+#detalle-actividad strong {
+    color: #333;
+}
+
+#relacionadas {
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+#relacionadas h3 {
+    margin-bottom: 15px;
+}
+
+#relacionadas ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+#relacionadas li {
+    flex: 1 1 30%;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+}
+
+#relacionadas li:hover {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#relacionadas li img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #ddd;
+}
+
+#relacionadas li p {
+    margin: 10px;
+    font-weight: bold;
+    color: #138d77;
+    text-decoration: none;
+}
+#relacionadas li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*--------------------------------------------------------------------------------------------------------------------------------------
+                                                    Responsive Design Index
+--------------------------------------------------------------------------------------------------------------------------------------*/
+
+/* Móvil: width <= 480px */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p, ul, li, details {
+        font-size: 14px;
+    }
+
+    #principal, #navegador {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #logo {
+        margin-bottom: 10px;
+        width: 80%; /* Ajustar el ancho del logo en móviles */
+        max-width: 150px; /* Limitar el ancho máximo del logo */
+    }
+
+    #titulo {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    #formulario {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    #navegador {
+        margin-top: 20px;
+    }
+
+    #navegador a {
+        font-size: 16px;
+        margin: 5px;
+        display: block;
+        padding: 8px; /* Aumentar el padding para mejor toque */
+    }
+
+    .boton {
+        font-size: 16px;
+        padding: 5px;
+    }
+
+    #main-index #Introduccion h1 {
+        font-size: 26px;
+    }
+
+    #main-index #Introduccion h2 {
+        font-size: 18px;
+    }
+
+    #main-index #Introduccion p {
+        font-size: 14px;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 95%;
+        height: auto;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    footer a {
+        width: 90%;
+        margin: 10px auto;
+        display: block;
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    footer #detalles {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    footer #detalles summary {
+        font-size: 12px;
+    }
+
+    footer #detalles p {
+        font-size: 12px;
+    }
+}
+
+/* Tablet: 481px <= width <= 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    p,
+    ul,
+    li,
+    details {
+        font-size: 16px;
+    }
+
+    #principal,
+    #navegador {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    #logo {
+        width: 150px;
+    }
+
+    #titulo {
+        font-size: 32px;
+    }
+
+    #formulario {
+        width: 60%;
+        margin: 15px auto;
+    }
+
+    #navegador {
+        margin-top: 20px;
+        justify-content: center; 
+    }
+
+    #navegador a {
+        font-size: 18px;
+        margin: 0 10px;
+        display: inline-block;
+    }
+
+    .boton {
+        font-size: 18px;
+        padding: 6px 10px;
+    }
+
+    #main-index #Introduccion h1 {
+        font-size: 30px;
+    }
+
+    #main-index #Introduccion h2 {
+        font-size: 20px;
+    }
+
+    #main-index #Introduccion p {
+        font-size: 16px;
+        padding: 20px;
+        width: 75%;
+        height: auto;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    footer a {
+        width: auto;
+        margin: 10px;
+        font-size: 14px;
+    }
+
+    footer #detalles {
+        width: auto;
+        margin: 10px;
+    }
+
+    footer #detalles summary {
+        font-size: 14px;
+    }
+
+    footer #detalles p {
+        font-size: 14px;
+    }
+}
+/*Monitor: width > 768px (Los estilos base ya están definidos para esto)*/
+
+/*--------------------------------------------------------------------------------------------------------------------------------------
+                                                    Responsive Design Actividades
+--------------------------------------------------------------------------------------------------------------------------------------*/
+
+/* Móvil: width <= 480px */
+@media (max-width: 480px) {
+    #main-actividades {
+        flex-direction: column;
+    }
+
+    #main-actividades aside {
+        width: 100%; 
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+
+    #menu {
+        width: 100%;
+    }
+
+    #actividades {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .paginacions, .paginaciona {
+        grid-column: 1; 
+        width: 80%; 
+        max-width: none;
+        margin: 10px auto;
+    }
+}
+
+/* Tablet: 481px <= width <= 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+    #main-actividades {
+        flex-direction: row; 
+    }
+
+    #main-actividades aside {
+        width: 200px;
+        padding: 15px;
+    }
+
+    #actividades {
+        grid-template-columns: repeat(2, 1fr); 
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .paginacions {
+        grid-column: 2;
+        max-width: 120px;
+        margin-left: auto;
+        margin-right: 10px;
+    }
+
+    .paginaciona {
+        grid-column: 1;
+        max-width: 120px;
+        margin-right: auto;
+        margin-left: 10px;
+    }
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------------------
+                                                    Panel Administración Actividades
+-------------------------------------------------------------------------------------------------------------------------------------*/
+
+#main-admin {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+
+#menu-categorias {
+    width: 250px;
+    background-color: #ccfaa4;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#menu-categorias h2 {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+#menu-categorias ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu-categorias li {
+    margin: 10px 0;
+    color: #138d77;
+}
+
+#zona-principal {
+    flex: 1;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#zona-principal h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.formulario-crud {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.formulario-crud label {
+    color: #138d77;
+}
+
+.formulario-crud input[type="text"],
+.formulario-crud textarea,
+.formulario-crud select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.formulario-crud input[type="submit"] {
+    background-color: #87be1a;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    color: black;
+    font-family: 'Pumpkin', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    width: fit-content;
+    align-self: center;
+}
+
+.formulario-crud input[type="submit"]:hover {
+    background-color: #76ab15;
+}
+
+/* Tabla de actividades */
+.tabla-actividades table {
+    border-collapse: collapse;
+    font-family: Calibri, sans-serif;
+    width: auto; 
+    margin: 20px auto 0 auto; 
+}
+
+.tabla-actividades thead {
+    background-color: #ccfaa4;
+    color: #138d77;
+}
+
+.tabla-actividades th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabla-actividades td img {
+    border-radius: 6px;
+    max-width: 100px;
+}
+
+/* Botones de editar y eliminar */
+.formulario-crud input[type="submit"] {
+    margin: 4px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.formulario-crud input[name="editar"] {
+    background-color: #138d77;
+    color: white;
+    border: none;
+}
+
+.formulario-crud input[name="editar"]:hover {
+    background-color: #0e6e5a;
+}
+
+.formulario-crud input[name="eliminar"] {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+}
+
+.formulario-crud input[name="eliminar"]:hover {
+    background-color: #c0392b;
+}
+
+/* Paginación */
+#paginacion {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#paginacion a {
+    background-color: #87be1a;
+    color: black;
+    padding: 6px 10px;
+    margin: 0 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Pumpkin';
+    font-size: 1rem;
+    display: inline-block;
+}
+
+#paginacion a.activo,
+#paginacion a:hover {
+    background-color: #76ab15;
+}
